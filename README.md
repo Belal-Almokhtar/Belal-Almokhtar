@@ -5,9 +5,8 @@
 
 Hi! I'm Belal, a **Data Analytics Engineer** with a Computer Science degree from **Beni Suef University**. 
 
-Put simply, I build the behind-the-scenes systems that turn messy, raw data into clean, reliable tables that teams can actually trust and use. While I enjoy building dashboards in **Power BI**, my main focus is the **data engineering** side of the job—building automated data pipelines, organizing data warehouses, and writing fast **SQL**, **Python**, and **SAS** code so data moves smoothly from raw sources to final reports.
+I build the behind-the-scenes systems that turn messy, raw data into clean, reliable tables that teams can actually trust and use. While I enjoy building dashboards in **Power BI**, my main focus is the **data engineering** side of the job—building automated data pipelines, organizing data warehouses, and writing fast **SQL**, **Python**, and **SAS** code so data moves smoothly from raw sources to final reports.
 
-Outside of my own projects, I serve as **Vice Head of the Data Analysis Committee** at the **IEEE Beni-Suef Student Branch (CS × CIS Joint Chapter)**, where I help fellow students learn data tools and work on hands-on projects.
 
 * 🏗️ **What I Do Best:** Data Engineering, ETL/ELT Pipelines, Data Warehousing & Analytics Engineering
 * ⚙️ **Main Tools:** SQL, Python, **SAS**, MS SQL Server, PostgreSQL & Power BI
